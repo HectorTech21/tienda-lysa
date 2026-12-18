@@ -134,7 +134,9 @@ El logo circular real aparece en header, footer y favicon; la sección de tienda
 
 - **Marcas confirmadas:** Gladiator, Cacharel, Anekke, Totto, Pepe Moll, Torrens (Torrens Hermanos, marroquinería) y Gabol. Nicole Lee USA y Bienoti aparecen solo en fichas (`catalogOnly`), sin menú ni tarjeta en «Nuestras marcas». Sin marca legible en la pieza, la línea de marca no se muestra.
 - **Logos:** seis aportados por la clienta (`logoStatus: "approved"`; Anekke usa el archivo `anneke-logo.png`). Torrens usa texto provisional hasta tener un archivo oficial autorizado. Detalle en `public/assets/marcas/README.md`. No usar un logo por el mero hecho de ser descargable, ni logos de empresas homónimas o de perfumes Cacharel.
-- **Imágenes:** las de `public/assets/photos/` (hero, categorías, editorial) son generadas e ilustrativas; no presentarlas como productos reales. Las fotos de producto son reales.
+- **Imágenes:** el hero (`hero*`) es generado e ilustrativo; no presentarlo como producto real. Desde el 18 de diciembre de 2026 las cuatro categorías (`categoria-*`) y el editorial «Menos prisa» (`editorial*`) son fotos reales de la tienda enviadas por la clienta (JPG 1024×1280 / 1536×1024 de respaldo y WebP en dos tamaños). Van por temporadas: de momento se cambian a mano en `index.html`; el panel aún no las gestiona. Las fotos de producto son reales.
+- **Marcas con logo:** nueve (las siete originales más Victorio & Lucchino y Pepe Jeans, añadidas el 18 de diciembre de 2026 a petición de la clienta; logos recortados de imágenes que envió por WhatsApp). Si las nueve cambian, actualizar «Nueve firmas…» en `index.html` y `script.js` y `MARCAS_FIJAS` en `admin.js`.
+- «La historia empieza aquí ↗» («Conoce Tienda Lysa») es un enlace al catálogo completo, igual que «Ver toda la selección».
 - No inventar productos, precios, stock, promociones, reseñas, garantías, envíos ni datos de contacto o de la titular.
 
 ## Accesibilidad
