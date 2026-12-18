@@ -10,7 +10,7 @@
     { id: "zapatillas", nombre: "Zapatillas" }
   ];
   // Marcas con logo en la tienda. Las demás se escriben con «Otra marca…».
-  const MARCAS_FIJAS = ["Gladiator", "Cacharel", "Anekke", "Totto", "Pepe Moll", "Torrens", "Gabol"];
+  const MARCAS_FIJAS = ["Gladiator", "Cacharel", "Anekke", "Totto", "Pepe Moll", "Torrens", "Gabol", "Victorio & Lucchino", "Pepe Jeans"];
   const OTRA = "__otra__";
   const LADO_MAXIMO = 1600;
   const MAX_FOTOS = 12;
