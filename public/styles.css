@@ -1085,7 +1085,7 @@ h2 {
   color:var(--muted);
   margin-top:14px
 }
-/* Flex en lugar de grid para centrar la última fila (son siete marcas): 4 columnas en
+/* Flex en lugar de grid para centrar la última fila (son nueve marcas): 4 columnas en
    escritorio, 3 en tablet y 2 en móvil, con los mismos cortes que el catálogo (768 y 1024). */
 .brands-grid {
   --brand-cols:4;
@@ -1355,11 +1355,24 @@ h2 {
   font-size:9px;
   letter-spacing:1.3px
 }
-.about-caption-heading>span+span {
+.about-caption-heading>.about-story-link {
   font-family:var(--serif);
   font-style:italic;
   font-size:17px;
-  letter-spacing:0
+  letter-spacing:0;
+  /* Enlace al catálogo: zona táctil de 44 px y subrayado fino como .text-link. */
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-height:var(--tap);
+  border-bottom:1px solid currentColor;
+  transition:gap .25s,color .25s
+}
+.about-caption-heading>.about-story-link:hover {
+  gap:14px
+}
+.about-caption-heading>.about-story-link:active {
+  color:#885563
 }
 .about-visual figcaption p {
   max-width:62ch;
@@ -2559,7 +2572,7 @@ dialog[open] {
     font-size:9px;
     letter-spacing:.9px
   }
-  .about-caption-heading>span+span {
+  .about-caption-heading>.about-story-link {
     font-size:16px
   }
   .about-copy {

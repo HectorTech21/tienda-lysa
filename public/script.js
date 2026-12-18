@@ -324,7 +324,7 @@
     $$("[data-brand]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.brand === filterState.brand)));
     brandToggle.classList.toggle("has-selection", filterState.brand !== "all");
     brandToggle.setAttribute("aria-label", `Marcas: ${filterState.brand === "all" ? "Todas las marcas" : brandName(filterState.brand)}`);
-    $("#brand-selection-label").textContent = filterState.brand === "all" ? "Siete firmas para encontrar tu estilo." : `Tu selección: ${brandName(filterState.brand)}`;
+    $("#brand-selection-label").textContent = filterState.brand === "all" ? "Nueve firmas para encontrar tu estilo." : `Tu selección: ${brandName(filterState.brand)}`;
     let text = categories[filterState.category] + " / " + (filterState.brand === "all" ? "Todas las marcas" : brandName(filterState.brand));
     if (filterState.favorites) text = "Tus piezas guardadas / " + text;
     $("#filter-description").textContent = text + ` · ${filteredProducts.length} ${filteredProducts.length === 1 ? "artículo" : "artículos"}`;

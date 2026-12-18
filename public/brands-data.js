@@ -11,6 +11,8 @@ const BRANDS = [
   { id: "pepe-moll", name: "Pepe Moll", families: ["Bolsos", "Mochilas", "Complementos"], website: "https://pepemoll.es/", logo: "assets/marcas/pepemoll-logo.jpg", logoStatus: "approved" },
   { id: "torrens", name: "Torrens", identity: "Torrens Hermanos · marroquinería", families: ["Bolsos", "Bandoleras", "Mochilas", "Carteras"], website: "https://www.torrenshermanos.com/", logo: null, logoStatus: "pending-verification" },
   { id: "gabol", name: "Gabol", families: ["Maletas", "Mochilas", "Estuches", "Neceseres", "Complementos"], website: "https://gabol.com/", logo: "assets/marcas/gabol-logo.png", logoStatus: "approved" },
+  { id: "victorio-lucchino", name: "Victorio & Lucchino", families: ["Bolsos", "Mochilas", "Complementos"], website: "https://www.victorioylucchino.com/", logo: "assets/marcas/victorio-lucchino-logo.png", logoStatus: "approved" },
+  { id: "pepe-jeans", name: "Pepe Jeans", families: ["Bolsos", "Mochilas", "Complementos"], website: "https://www.pepejeans.com/", logo: "assets/marcas/pepejeans-logo.png", logoStatus: "approved" },
   { id: "nicole-lee-usa", name: "Nicole Lee USA", catalogOnly: true },
   { id: "bienoti", name: "Bienoti", catalogOnly: true }
 ];
