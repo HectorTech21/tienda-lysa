@@ -221,7 +221,7 @@
       button.append(label);
       const arrow = document.createElement("span");
       arrow.setAttribute("aria-hidden", "true");
-      arrow.textContent = "↗";
+      arrow.innerHTML = '<svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg>';
       button.append(arrow);
       menu.append(button);
       grid.append(createBrandCard(brand));
@@ -262,7 +262,7 @@
     image.draggable = false;
     const viewLabel = document.createElement("span");
     viewLabel.className = "product-view";
-    viewLabel.textContent = "Ver detalles ↗";
+    viewLabel.innerHTML = 'Ver detalles ' + '<svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg>';
     view.append(image, viewLabel);
     const favoriteButton = document.createElement("button");
     favoriteButton.type = "button";
@@ -294,7 +294,7 @@
     discover.className = "text-link product-discover";
     discover.href = view.href;
     discover.dataset.product = product.id;
-    discover.textContent = "Ver detalles ↗";
+    discover.innerHTML = 'Ver detalles ' + '<svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg>';
     const status = document.createElement("p");
     status.className = "product-catalog-status";
     status.textContent = priceText(product);
@@ -640,7 +640,7 @@
   $$("[data-contact]").forEach(link => {
     if (generalWhatsAppUrl) {
       link.href = generalWhatsAppUrl;
-      if (!link.hasAttribute("aria-label")) link.setAttribute("aria-label", `${link.textContent.replace("↗", "").trim()}: WhatsApp de Tienda Lysa (abre una nueva pestaña)`);
+      if (!link.hasAttribute("aria-label")) link.setAttribute("aria-label", `${link.textContent.trim()}: WhatsApp de Tienda Lysa (abre una nueva pestaña)`);
     } else {
       link.removeAttribute("href");
       link.setAttribute("aria-disabled", "true");
